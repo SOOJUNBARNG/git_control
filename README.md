@@ -1,6 +1,6 @@
 # 🗂️ git_control — SOOJUNBARNG リポジトリ管理
 
-> 最終更新: 2026-11-23 04:43 UTC | 合計: 64件
+> 最終更新: 2026-11-30 05:05 UTC | 合計: 66件
 
 全リポジトリの一覧・管理スクリプトをまとめたハブリポジトリ。**このREADMEは毎日自動更新されます。**
 
@@ -30,14 +30,16 @@
 
 ---
 
-## リポジトリ一覧 (64件)
+## リポジトリ一覧 (66件)
 
 ### 📦 その他
 
 | リポジトリ | 公開 | 説明 | 最終更新 | リンク |
 |-----------|------|------|----------|--------|
+| Cat_ceaser_mac_game | 🔒 | シーザー3 (Caesar 3) をMacとスマートフォンで操作できるようにした拡張版です。 | 2026-11-30 | [link](https://github.com/SOOJUNBARNG/Cat_ceaser_mac_game) |
+| IT_subjob_HP_product | 🔒 | IT外注開発の受付サイト。サービス紹介・料金モーダル・問い合わせフォームと管理者画面。Firebase Hosting + Firestore、GitHub Actions で自動デプロイ。 | 2026-11-28 | [link](https://github.com/SOOJUNBARNG/IT_subjob_HP_product) |
+| JINJER_login_APP_web_product | 🔒 | — | 2026-11-26 | [link](https://github.com/SOOJUNBARNG/JINJER_login_APP_web_product) |
 | GCP_IAM_COST_CONTROL | 🔒 | GCP/Firebaseの支払い状況を項目別に把握し、プロジェクトをローカルGitリポジトリに紐づけて一覧できるダッシュボードツール。 | 2026-11-22 | [link](https://github.com/SOOJUNBARNG/GCP_IAM_COST_CONTROL) |
-| IT_subjob_HP_product | 🔒 | — | 2026-11-15 | [link](https://github.com/SOOJUNBARNG/IT_subjob_HP_product) |
 | oasis_seoul_webpage_product | 🔒 | OASIS SEOUL 公式ウェブサイト — ラグジュアリー会員制サービス | Firebase Hosting + Gemini AI + Firestore | 2026-11-15 | [link](https://github.com/SOOJUNBARNG/oasis_seoul_webpage_product) |
 | Global_trading_game_product | 🔒 | 거상처럼 땅을 걸으며 장사를 배우고, 대항해시대처럼 바다를 건너 세계로 나아가는 고양이 교역 게임이에요. | 2026-11-11 | [link](https://github.com/SOOJUNBARNG/Global_trading_game_product) |
 | Data_etl_task | 🔒 | 会計データ（摘要テキスト）の構造化ETLパイプライン。ユニーク抽出・カテゴリ分類・人名/業者抽出・LEFT JOIN・集計サマリーまでをPythonスクリプト4本で自動化。 | 2026-11-04 | [link](https://github.com/SOOJUNBARNG/Data_etl_task) |
@@ -64,11 +66,11 @@
 
 | リポジトリ | 公開 | 説明 | 最終更新 | リンク |
 |-----------|------|------|----------|--------|
+| Global_trading_novel_write | 🔒 | 1610年の냥해(猫海)から希望峰まで、猫族が商いで世界をつなぐ 2D ブラウザ貿易ゲーム。 | 2026-11-30 | [link](https://github.com/SOOJUNBARNG/Global_trading_novel_write) |
 | PPTAgent_barng | 🌐 | PPTAgent: Generating and Evaluating Presentations Beyond Text-to-Slides | 2026-11-22 | [link](https://github.com/SOOJUNBARNG/PPTAgent_barng) |
 | PPT_make_job_hunting_in_japan_product | 🔒 | — | 2026-11-18 | [link](https://github.com/SOOJUNBARNG/PPT_make_job_hunting_in_japan_product) |
 | AI_make_music_make_product | 🔒 | — | 2026-11-14 | [link](https://github.com/SOOJUNBARNG/AI_make_music_make_product) |
 | Write_novel_product | 🔒 | 결정의 궤적 소설 라이터 — Qwen2.5-7B-Instruct-1M (1M context) で設定集＋本編全文を読み込み次の章を自動生成 / GCP T4対応 | 2026-11-12 | [link](https://github.com/SOOJUNBARNG/Write_novel_product) |
-| Global_trading_novel_write | 🔒 | — | 2026-11-08 | [link](https://github.com/SOOJUNBARNG/Global_trading_novel_write) |
 | Claude_base_spread_sheet_ppt_google_doc_MCP | 🔒 | Claude との会話を Google Sheets / Docs / Slides に直接書き込む個人用 MCP サーバー。コピペ不要、新規ファイル作成不要。10ツール稼働中。 | 2026-10-01 | [link](https://github.com/SOOJUNBARNG/Claude_base_spread_sheet_ppt_google_doc_MCP) |
 | Yolov10_task | 🔒 | YOLOv10 + MediaPipe を使って PC カメラ映像からリアルタイムに業務状況を検出するシステムです。 | 2026-08-24 | [link](https://github.com/SOOJUNBARNG/Yolov10_task) |
 | novel-writer-korean | 🌐 | LLMを使った長編小説自動執筆ツール。Claude・GPT・Gemini・Mistral対応。アウトライン→ドラフト→仕上げの3段階で小説を生成します。 | 2026-07-28 | [link](https://github.com/SOOJUNBARNG/novel-writer-korean) |
