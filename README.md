@@ -1,6 +1,6 @@
 # 🗂️ git_control — SOOJUNBARNG リポジトリ管理
 
-> 最終更新: 2026-11-30 05:05 UTC | 合計: 66件
+> 最終更新: 2026-12-07 05:10 UTC | 合計: 67件
 
 全リポジトリの一覧・管理スクリプトをまとめたハブリポジトリ。**このREADMEは毎日自動更新されます。**
 
@@ -30,17 +30,17 @@
 
 ---
 
-## リポジトリ一覧 (66件)
+## リポジトリ一覧 (67件)
 
 ### 📦 その他
 
 | リポジトリ | 公開 | 説明 | 最終更新 | リンク |
 |-----------|------|------|----------|--------|
+| JINJER_login_APP_web_product | 🔒 | Androidタブレット用 JINJER勤怠 自動ログインアプリ(APK)生成ツール。YAMLにアカウントを書いてPythonを実行するだけ | 2026-12-03 | [link](https://github.com/SOOJUNBARNG/JINJER_login_APP_web_product) |
+| oasis_seoul_webpage_product | 🔒 | OASIS SEOUL 公式ウェブサイト — ソウルのラグジュアリーVIPサービス｜日韓対応・VIPプラン・レストランガイド（179軒）・モバイル対応｜Firebase Hosting + Firestore + Gemini AI | 2026-11-30 | [link](https://github.com/SOOJUNBARNG/oasis_seoul_webpage_product) |
 | Cat_ceaser_mac_game | 🔒 | シーザー3 (Caesar 3) をMacとスマートフォンで操作できるようにした拡張版です。 | 2026-11-30 | [link](https://github.com/SOOJUNBARNG/Cat_ceaser_mac_game) |
 | IT_subjob_HP_product | 🔒 | IT外注開発の受付サイト。サービス紹介・料金モーダル・問い合わせフォームと管理者画面。Firebase Hosting + Firestore、GitHub Actions で自動デプロイ。 | 2026-11-28 | [link](https://github.com/SOOJUNBARNG/IT_subjob_HP_product) |
-| JINJER_login_APP_web_product | 🔒 | — | 2026-11-26 | [link](https://github.com/SOOJUNBARNG/JINJER_login_APP_web_product) |
 | GCP_IAM_COST_CONTROL | 🔒 | GCP/Firebaseの支払い状況を項目別に把握し、プロジェクトをローカルGitリポジトリに紐づけて一覧できるダッシュボードツール。 | 2026-11-22 | [link](https://github.com/SOOJUNBARNG/GCP_IAM_COST_CONTROL) |
-| oasis_seoul_webpage_product | 🔒 | OASIS SEOUL 公式ウェブサイト — ラグジュアリー会員制サービス | Firebase Hosting + Gemini AI + Firestore | 2026-11-15 | [link](https://github.com/SOOJUNBARNG/oasis_seoul_webpage_product) |
 | Global_trading_game_product | 🔒 | 거상처럼 땅을 걸으며 장사를 배우고, 대항해시대처럼 바다를 건너 세계로 나아가는 고양이 교역 게임이에요. | 2026-11-11 | [link](https://github.com/SOOJUNBARNG/Global_trading_game_product) |
 | Data_etl_task | 🔒 | 会計データ（摘要テキスト）の構造化ETLパイプライン。ユニーク抽出・カテゴリ分類・人名/業者抽出・LEFT JOIN・集計サマリーまでをPythonスクリプト4本で自動化。 | 2026-11-04 | [link](https://github.com/SOOJUNBARNG/Data_etl_task) |
 | Make_image_product | 🔒 | GCP T4 GPU + Pony Diffusion V6 XL로 1610년대 무역항 배경 안트로포모픽 고양이 캐릭터 초상화 생성 (45명) | 2026-11-04 | [link](https://github.com/SOOJUNBARNG/Make_image_product) |
@@ -62,6 +62,36 @@
 | auto_contact_form_task | 🔒 | AIでお問い合わせフォームを自動検出・入力する営業自動化ツール（Selenium + Claude API） | 2026-07-21 | [link](https://github.com/SOOJUNBARNG/auto_contact_form_task) |
 | Google_ads_control | 🔒 | Google Ads API を使い、月間予算目標に合わせてキャンペーン予算を自動調整するPythonスクリプト | 2026-07-20 | [link](https://github.com/SOOJUNBARNG/Google_ads_control) |
 
+### 👔 鳩ヶ谷系
+
+| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
+|-----------|------|------|----------|--------|
+| Tokiwa_Hatogaya_personal_control_product | 🔒 | — | 2026-12-07 | [link](https://github.com/SOOJUNBARNG/Tokiwa_Hatogaya_personal_control_product) |
+
+### 🏬 その他法人・外部案件
+
+| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
+|-----------|------|------|----------|--------|
+| YRC-shukatsu-lab | 🔒 | 外資・日系就活支援Webアプリ｜記事・企業検索・AIエントリシート添削・選考管理 | Firebase + Gemini 2.5 Flash | 2026-08-22 | [link](https://github.com/SOOJUNBARNG/YRC-shukatsu-lab) |
+| job_quit_simple_task | 🌐 | 従業員の勤怠・給与データから退職リスクを事前検知するMLパイプライン（ロジスティック回帰・ランダムフォレスト・勾配ブースティング） | 2026-08-08 | [link](https://github.com/SOOJUNBARNG/job_quit_simple_task) |
+| Ser_inc_HP | 🔒 | SER株式会社の公式コーポレートサイト — 韓国テクノロジー・文化と日本市場をつなぐ東京拠点の企業（METAX・ヘルスケア・エンターテインメント） | 2026-07-28 | [link](https://github.com/SOOJUNBARNG/Ser_inc_HP) |
+| MA_Techno | 🔒 | 企業リストのスクレイピングを支援するスクリプト集 | 2026-07-21 | [link](https://github.com/SOOJUNBARNG/MA_Techno) |
+| Sake_selling_ecshop | 🔒 | 韓国語話者向けの日本酒販売ECサイト（React + Vite + Firebase）。 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/Sake_selling_ecshop) |
+
+### 👤 個人・キャリア系
+
+| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
+|-----------|------|------|----------|--------|
+| barng-career-site | 🔒 | Soojun Barng's multilingual career/resume site with a Tokiwa Health OKR reporting integration | 2026-10-25 | [link](https://github.com/SOOJUNBARNG/barng-career-site) |
+
+### 🔧 ツール・管理系
+
+| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
+|-----------|------|------|----------|--------|
+| git_control | 🌐 | SOOJUNBARNG 全リポジトリの一覧・管理ハブ。READMEは毎日自動更新。 | 2026-11-09 | [link](https://github.com/SOOJUNBARNG/git_control) |
+| All_general_data_for_barng | 🔒 | 個人資料を整理する個人用アーカイブリポジトリ | 2026-10-25 | [link](https://github.com/SOOJUNBARNG/All_general_data_for_barng) |
+| Data_upload_and_download | 🔒 | AWSクラウド移行前にデータをTableauで週次・月次で観測するための臨時ツール。 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/Data_upload_and_download) |
+
 ### 🤖 AI・自動化系
 
 | リポジトリ | 公開 | 説明 | 最終更新 | リンク |
@@ -79,20 +109,6 @@
 | ai_diary_app | 🔒 | samples, guidance on mobile development, and a full API reference. | 2026-07-21 | [link](https://github.com/SOOJUNBARNG/ai_diary_app) |
 | AI_Voice_bot_netlify | 🔒 | User -> Node.js (このコード) -> Dialogflow CX (Intent) -> 固定の回答 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/AI_Voice_bot_netlify) |
 | nanobrowser | 🌐 | Open-source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator. | 2025-03-12 | [link](https://github.com/SOOJUNBARNG/nanobrowser) |
-
-### 🔧 ツール・管理系
-
-| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
-|-----------|------|------|----------|--------|
-| git_control | 🌐 | SOOJUNBARNG 全リポジトリの一覧・管理ハブ。READMEは毎日自動更新。 | 2026-11-09 | [link](https://github.com/SOOJUNBARNG/git_control) |
-| All_general_data_for_barng | 🔒 | 個人資料を整理する個人用アーカイブリポジトリ | 2026-10-25 | [link](https://github.com/SOOJUNBARNG/All_general_data_for_barng) |
-| Data_upload_and_download | 🔒 | AWSクラウド移行前にデータをTableauで週次・月次で観測するための臨時ツール。 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/Data_upload_and_download) |
-
-### 👤 個人・キャリア系
-
-| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
-|-----------|------|------|----------|--------|
-| barng-career-site | 🔒 | Soojun Barng's multilingual career/resume site with a Tokiwa Health OKR reporting integration | 2026-10-25 | [link](https://github.com/SOOJUNBARNG/barng-career-site) |
 
 ### 🏥 医療・病院系
 
@@ -121,16 +137,6 @@
 | line-works-mcp-server | 🔒 | LINE WORKSをMCP経由で操作するサーバー(メッセージ送信・ユーザー一覧・タスク作成・トーク要約) / MCP server for LINE WORKS — messaging, users, tasks, and talk summaries. Mock data demo. | 2026-08-09 | [link](https://github.com/SOOJUNBARNG/line-works-mcp-server) |
 | LINE_TASK_CONTROL | 🔒 | LINE WORKS APIでユーザー一覧取得・タスク作成・一括登録を行うスクリプト集。 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/LINE_TASK_CONTROL) |
 | LINE_LINEWORKS_GAS_SERVER_AI_CHATSERVICE | 🔒 | LINEとLINE WORKSの両方に対応したAIチャットサービス。 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/LINE_LINEWORKS_GAS_SERVER_AI_CHATSERVICE) |
-
-### 🏬 その他法人・外部案件
-
-| リポジトリ | 公開 | 説明 | 最終更新 | リンク |
-|-----------|------|------|----------|--------|
-| YRC-shukatsu-lab | 🔒 | 外資・日系就活支援Webアプリ｜記事・企業検索・AIエントリシート添削・選考管理 | Firebase + Gemini 2.5 Flash | 2026-08-22 | [link](https://github.com/SOOJUNBARNG/YRC-shukatsu-lab) |
-| job_quit_simple_task | 🌐 | 従業員の勤怠・給与データから退職リスクを事前検知するMLパイプライン（ロジスティック回帰・ランダムフォレスト・勾配ブースティング） | 2026-08-08 | [link](https://github.com/SOOJUNBARNG/job_quit_simple_task) |
-| Ser_inc_HP | 🔒 | SER株式会社の公式コーポレートサイト — 韓国テクノロジー・文化と日本市場をつなぐ東京拠点の企業（METAX・ヘルスケア・エンターテインメント） | 2026-07-28 | [link](https://github.com/SOOJUNBARNG/Ser_inc_HP) |
-| MA_Techno | 🔒 | 企業リストのスクレイピングを支援するスクリプト集 | 2026-07-21 | [link](https://github.com/SOOJUNBARNG/MA_Techno) |
-| Sake_selling_ecshop | 🔒 | 韓国語話者向けの日本酒販売ECサイト（React + Vite + Firebase）。 | 2026-07-18 | [link](https://github.com/SOOJUNBARNG/Sake_selling_ecshop) |
 
 ### 📊 データ・スクレイピング系
 
